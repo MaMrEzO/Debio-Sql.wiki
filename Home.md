@@ -19,8 +19,9 @@ Planed Features:
 
 As discussed currently the DSql will be available for free use without Source.
 DSql Uses:
-  SynEdit from [SynEdit](http://wiki.freepascal.org/SynEdit)
-  IBX from [IBX](https://www.mwasoftware.co.uk/ibx)
-  Designed by the Lazarus RAD tools [Lazarus IDE](https://www.lazarus-ide.org/)
-  Compiled (Crossed) with the [FreePascal Compiler](https://freepascal.org/)
+ * SynEdit from [SynEdit](http://wiki.freepascal.org/SynEdit)
+ * IBX from [IBX](https://www.mwasoftware.co.uk/ibx)
+ * Designed by the Lazarus RAD tools [Lazarus IDE](https://www.lazarus-ide.org/)
+ * Compiled (Crossed) with the [FreePascal Compiler](https://freepascal.org/)
+ * Icons from [Fuge Icon Set](p.yusukekamiyamane.com) 
   
